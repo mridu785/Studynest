@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Metadata -->
+    <title>AHSEC Study Notes & Resources for Class 11 | StudyNest</title>
+    <meta name="description" content="Explore free AHSEC study notes, important questions, MCQs, and revision materials for Assam higher-secondary students. Independent educational resources.">
+    <meta name="theme-color" content="#1e3a8a">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="AHSEC Study Notes & Resources for Class 11 | StudyNest">
+    <meta property="og:description" content="Explore independent study notes, chapter resources, important questions, and MCQs for Assam higher-secondary students.">
+    <meta property="og:type" content="website">
+    <!-- Replace placeholder domain with actual production domain. -->
+    <meta property="og:url" content="https://your-domain.example/ahsec.html">
+    
+    <!-- Canonical URL -->
+    <!-- Replace placeholder domain with actual production domain. -->
+    <link rel="canonical" href="https://your-domain.example/ahsec.html">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "AHSEC Study Notes & Resources for Class 11",
+      "description": "Independent educational resources for students following the Assam higher-secondary curriculum. Free notes, MCQs, and important questions.",
+      "url": "https://your-domain.example/ahsec.html"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://your-domain.example/index.html"
+      },{
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Boards",
+        "item": "https://your-domain.example/boards.html"
+      },{
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AHSEC",
+        "item": "https://your-domain.example/ahsec.html"
+      }]
+    }
+    </script>
+
+    <style>
+        /* ==========================================================================
+           1. ROOT VARIABLES
+           ========================================================================== */
+        :root {
+            /* Light Theme */
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --bg-surface-alt: #f1f5f9;
+            --bg-notice: #eff6ff;
+            
+            --color-primary: #1e3a8a; /* Deep Blue */
+            --color-primary-hover: #1e40af;
+            --color-secondary: #3b82f6; /* Accent Blue */
+            --color-success: #10b981;
+            --color-info: #3b82f6;
+            --color-disabled: #94a3b8;
+            
+            --text-main: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --text-on-primary: #ffffff;
+            
+            --border-color: #e2e8f0;
+            --border-color-hover: #cbd5e1;
+            
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            
+            --radius-sm: 0.375rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            
+            --transition-fast: 0.2s ease;
+            --transition-normal: 0.3s ease;
+            
+            --header-height: 72px;
+            --container-padding: 1.5rem;
+        }
+
+        /* 20. DARK MODE */
+        [data-theme="dark"] {
+            --bg-body: #0f172a;
+            --bg-surface: #1e293b;
+            --bg-surface-alt: #334155;
+            --bg-notice: #172554;
+            
+            --color-primary: #60a5fa; 
+            --color-primary-hover: #93c5fd;
+            --color-secondary: #3b82f6;
+            --color-info: #60a5fa;
+            --color-disabled: #475569;
+            
+            --text-main: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --text-on-primary: #0f172a;
+            
+            --border-color: #334155;
+            --border-color-hover: #475569;
+            
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+        }
+
+        /* ==========================================================================
+           2. RESET
+           ========================================================================== */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        /* ==========================================================================
+           3. BASE STYLES
+           ========================================================================== */
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body); color: var(--text-main);
+            line-height: 1.6; -webkit-font-smoothing: antialiased;
+        }
+        a { color: var(--color-primary); text-decoration: none; transition: color var(--transition-fast); }
+        a:hover { color: var(--color-primary-hover); }
+        ul { list-style: none; }
+        img, svg { display: block; max-width: 100%; }
+        button { cursor: pointer; font-family: inherit; border: none; background: none; }
+
+        /* ==========================================================================
+           22. ACCESSIBILITY
+           ========================================================================== */
+        :focus-visible { outline: 2px solid var(--color-secondary); outline-offset: 2px; border-radius: var(--radius-sm); }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+        /* ==========================================================================
+           4. TYPOGRAPHY
+           ========================================================================== */
+        h1, h2, h3, h4, h5, h6 { font-weight: 700; line-height: 1.2; color: var(--text-main); }
+        h1 { font-size: 2.25rem; letter-spacing: -0.025em; margin-bottom: 1rem; }
+        h2 { font-size: 1.875rem; margin-bottom: 1rem; }
+        h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+        p { margin-bottom: 1rem; color: var(--text-secondary); }
+        .section-desc { font-size: 1.125rem; color: var(--text-secondary); margin-bottom: 2.5rem; max-width: 700px; }
+        .text-center { text-align: center; margin-left: auto; margin-right: auto; }
+
+        /* ==========================================================================
+           5. CONTAINER & LAYOUT
+           ========================================================================== */
+        .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 var(--container-padding); }
+        section { padding: 4rem 0; }
+        .flex { display: flex; }
+        .items-center { align-items: center; }
+        .justify-between { justify-content: space-between; }
+        .justify-center { justify-content: center; }
+        .flex-col { flex-direction: column; }
+        .grid { display: grid; }
+        .gap-4 { gap: 1rem; }
+        .gap-6 { gap: 1.5rem; }
+
+        /* ==========================================================================
+           12. BUTTONS & UI COMPONENTS
+           ========================================================================== */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center;
+            padding: 0.75rem 1.5rem; font-size: 1rem; font-weight: 600;
+            border-radius: var(--radius-md); transition: all var(--transition-fast); text-align: center; gap: 0.5rem;
+        }
+        .btn-primary { background-color: var(--color-primary); color: var(--text-on-primary) !important; }
+        .btn-primary:hover { background-color: var(--color-primary-hover); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+        .btn-secondary { background-color: var(--bg-surface); color: var(--text-main) !important; border: 1px solid var(--border-color); }
+        .btn-secondary:hover { background-color: var(--bg-surface-alt); border-color: var(--border-color-hover); }
+        .btn-disabled { background-color: var(--bg-surface-alt); color: var(--color-disabled) !important; border: 1px solid var(--border-color); cursor: not-allowed; }
+
+        .badge {
+            display: inline-flex; align-items: center; padding: 0.25rem 0.75rem;
+            font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+            background-color: var(--bg-surface-alt); color: var(--color-primary);
+            border-radius: 9999px; border: 1px solid var(--border-color); margin-bottom: 1rem;
+        }
+        .badge-disabled { color: var(--color-disabled); border-color: var(--border-color); }
+        
+        .icon { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .icon-container {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 48px; height: 48px; border-radius: var(--radius-md);
+            background-color: var(--bg-surface-alt); color: var(--color-primary); margin-bottom: 1rem;
+        }
+
+        .card {
+            background-color: var(--bg-surface); border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg); padding: 1.5rem;
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+            display: flex; flex-direction: column; height: 100%;
+        }
+
+        /* ==========================================================================
+           6. HEADER & 7. NAVIGATION
+           ========================================================================== */
+        .site-header {
+            position: sticky; top: 0; z-index: 50; background-color: var(--bg-surface);
+            border-bottom: 1px solid var(--border-color); height: var(--header-height);
+            display: flex; align-items: center;
+        }
+        .brand-logo { display: flex; align-items: center; gap: 0.5rem; font-size: 1.5rem; font-weight: 800; color: var(--color-primary); }
+        .brand-desc { display: none; font-size: 0.875rem; color: var(--text-muted); font-weight: normal; }
+
+        .desktop-nav { display: none; }
+        .desktop-nav ul { display: flex; gap: 1.5rem; }
+        .desktop-nav a { color: var(--text-secondary); font-weight: 500; padding: 0.5rem 0; }
+        .desktop-nav a:hover { color: var(--color-primary); }
+
+        .header-actions { display: flex; align-items: center; gap: 0.5rem; }
+        .icon-btn {
+            display: flex; align-items: center; justify-content: center;
+            width: 40px; height: 40px; border-radius: var(--radius-md);
+            color: var(--text-secondary); transition: background var(--transition-fast);
+        }
+        .icon-btn:hover { background-color: var(--bg-surface-alt); color: var(--color-primary); }
+
+        /* 8. MOBILE NAVIGATION */
+        .menu-toggle { display: flex; }
+        .mobile-nav-overlay {
+            position: fixed; top: var(--header-height); left: 0; right: 0; bottom: 0;
+            background-color: var(--bg-surface); z-index: 40;
+            transform: translateX(100%); transition: transform var(--transition-normal);
+            overflow-y: auto; padding: 2rem var(--container-padding);
+        }
+        .mobile-nav-overlay.is-open { transform: translateX(0); }
+        .mobile-nav-list { display: flex; flex-direction: column; gap: 1.5rem; }
+        .mobile-nav-list a { display: block; font-size: 1.25rem; font-weight: 600; color: var(--text-main); }
+
+        /* ==========================================================================
+           9. BREADCRUMB
+           ========================================================================== */
+        .breadcrumb-section {
+            background-color: var(--bg-surface); border-bottom: 1px solid var(--border-color); padding: 1rem 0;
+        }
+        .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--text-muted); }
+        .breadcrumb a { color: var(--text-secondary); font-weight: 500; }
+        .breadcrumb a:hover { color: var(--color-primary); text-decoration: underline; }
+        .breadcrumb-separator { color: var(--border-color-hover); font-size: 0.75rem; }
+        .breadcrumb-current { color: var(--text-main); font-weight: 600; }
+
+        /* ==========================================================================
+           10. HERO SECTION
+           ========================================================================== */
+        .hero { padding: 4rem 0 3rem; text-align: center; }
+        .hero h1 { max-width: 800px; margin: 0 auto 1rem; }
+        .hero-note { display: block; font-size: 0.875rem; color: var(--text-muted); margin-top: 1rem; }
+        
+        .hero-actions { display: flex; flex-direction: column; gap: 1rem; justify-content: center; margin-top: 2.5rem; }
+
+        /* 11. SEARCH */
+        .search-wrapper { max-width: 600px; margin: 2rem auto 0; position: relative; display: flex; }
+        .search-input {
+            width: 100%; padding: 1rem 1rem 1rem 3.25rem; font-size: 1rem;
+            border: 2px solid var(--border-color); border-radius: var(--radius-lg);
+            background-color: var(--bg-surface); color: var(--text-main);
+            transition: border-color var(--transition-fast);
+        }
+        .search-input:focus { outline: none; border-color: var(--color-primary); }
+        .search-input.is-invalid { border-color: #ef4444; }
+        .search-icon-input { position: absolute; left: 1.25rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); }
+        .search-btn { position: absolute; right: 0.5rem; top: 0.5rem; bottom: 0.5rem; padding: 0 1.5rem; border-radius: var(--radius-md); }
+
+        /* INFO FLOW CARD */
+        .info-flow-wrapper {
+            max-width: 900px; margin: 2rem auto 4rem; padding: 1.5rem;
+            background-color: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg);
+        }
+        .info-flow-title { font-size: 1.125rem; text-align: center; margin-bottom: 1.5rem; color: var(--text-main); }
+        .info-flow { display: flex; flex-direction: column; gap: 1rem; align-items: center; justify-content: center; }
+        .flow-step { display: flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--text-secondary); background: var(--bg-surface-alt); padding: 0.5rem 1rem; border-radius: var(--radius-md); text-align: center; }
+        .flow-arrow { color: var(--color-primary); }
+
+        /* ==========================================================================
+           13. CLASS CARDS
+           ========================================================================== */
+        .class-section { background-color: var(--bg-surface-alt); }
+        .class-grid { grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 2rem; max-width: 900px; margin-left: auto; margin-right: auto; }
+        
+        .class-card-link { display: block; height: 100%; color: inherit; text-decoration: none; }
+        .class-card-link:hover .card { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: var(--color-primary); }
+        .class-card-link:hover .btn-secondary { background-color: var(--color-primary); color: var(--text-on-primary) !important; border-color: var(--color-primary); }
+        .class-card-link:hover .card-arrow { transform: translateX(4px); color: var(--color-primary); }
+        
+        .class-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1rem; }
+        .class-badge { font-size: 0.875rem; font-weight: 600; color: var(--color-primary); background-color: var(--bg-notice); padding: 0.25rem 0.75rem; border-radius: var(--radius-sm); }
+        .card-arrow { color: var(--text-muted); transition: transform var(--transition-fast), color var(--transition-fast); }
+        
+        .class-card-link p { flex-grow: 1; margin-bottom: 1.5rem; }
+        .class-card-link .btn { width: 100%; pointer-events: none; }
+        
+        .class-inactive { opacity: 0.8; }
+        .class-inactive .card { border-style: dashed; }
+        .class-inactive p { color: var(--text-muted); margin-bottom: 1.5rem; flex-grow: 1; }
+        .class-inactive .btn { width: 100%; }
+
+        /* ==========================================================================
+           14. SUBJECT CARDS
+           ========================================================================== */
+        .subject-grid { grid-template-columns: 1fr; gap: 1rem; margin-bottom: 2rem; }
+        .subject-card {
+            display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 1.5rem;
+            background-color: var(--bg-surface); border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg); color: inherit; transition: all var(--transition-fast);
+        }
+        .subject-card:hover { border-color: var(--color-primary); background-color: var(--bg-surface-alt); transform: translateY(-2px); }
+        .subject-info h3 { font-size: 1.125rem; margin-bottom: 0.25rem; }
+        .subject-info p { margin: 0; font-size: 0.875rem; color: var(--text-secondary); }
+        .subject-arrow { color: var(--text-muted); }
+        .subject-card:hover .subject-arrow { color: var(--color-primary); transform: translateX(4px); }
+
+        .stream-note {
+            background-color: var(--bg-surface-alt); border-radius: var(--radius-md);
+            padding: 1rem; text-align: center; color: var(--text-secondary); font-size: 0.9375rem; max-width: 800px; margin: 0 auto;
+        }
+
+        /* ==========================================================================
+           15. RESOURCE CARDS
+           ========================================================================== */
+        .resource-grid { grid-template-columns: 1fr; gap: 1rem; }
+        .resource-card {
+            display: flex; align-items: flex-start; gap: 1rem; padding: 1.5rem;
+            background-color: var(--bg-surface); border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg); transition: all var(--transition-fast);
+            color: inherit; text-decoration: none;
+        }
+        .resource-card:hover { border-color: var(--color-primary); background-color: var(--bg-surface-alt); transform: translateX(4px); }
+        .resource-card .icon-container { margin-bottom: 0; flex-shrink: 0; }
+        .resource-card h3 { margin-bottom: 0.25rem; font-size: 1.125rem; }
+        .resource-card p { margin-bottom: 0; font-size: 0.875rem; color: var(--text-secondary); }
+
+        /* ==========================================================================
+           16. TIMELINE (STUDY PATH)
+           ========================================================================== */
+        .steps-section { background-color: var(--bg-surface-alt); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+        .steps-container { display: flex; flex-direction: column; gap: 2rem; position: relative; max-width: 1000px; margin: 0 auto; }
+        .step-item { display: flex; align-items: flex-start; gap: 1.25rem; position: relative; z-index: 2; }
+        .step-number {
+            width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%;
+            background-color: var(--color-primary); color: var(--text-on-primary);
+            display: flex; align-items: center; justify-content: center;
+            font-weight: bold; font-size: 1.125rem; border: 4px solid var(--bg-surface-alt);
+        }
+        .step-content h3 { font-size: 1.125rem; margin-bottom: 0.25rem; }
+        .step-content p { font-size: 0.9375rem; margin-bottom: 0; }
+
+        /* ==========================================================================
+           17. INFORMATION BOXES & NOTICES
+           ========================================================================== */
+        .notice-box {
+            background-color: var(--bg-notice); border: 1px solid var(--color-info);
+            border-radius: var(--radius-lg); padding: 1.5rem; margin: 2rem auto;
+            display: flex; align-items: flex-start; gap: 1rem; max-width: 900px;
+        }
+        .notice-icon { color: var(--color-info); flex-shrink: 0; margin-top: 0.25rem; }
+        .notice-content h3 { color: var(--color-info); font-size: 1.125rem; margin-bottom: 0.5rem; }
+        .notice-content p { color: var(--text-main); font-size: 0.9375rem; margin-bottom: 0; text-align: left; }
+
+        .explore-more { max-width: 900px; margin: 3rem auto 0; text-align: center; padding-top: 2rem; border-top: 1px solid var(--border-color); }
+        .explore-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
+        .explore-links a { font-size: 0.9375rem; font-weight: 500; background: var(--bg-surface); padding: 0.5rem 1rem; border: 1px solid var(--border-color); border-radius: 999px; }
+        .explore-links a:hover { border-color: var(--color-primary); color: var(--color-primary); background: var(--bg-notice); }
+
+        /* ==========================================================================
+           18. ADVERTISEMENT PLACEHOLDERS
+           ========================================================================== */
+        .ad-placeholder {
+            margin: 2rem auto; width: 100%; max-width: 728px; min-height: 90px;
+            background-color: var(--bg-surface-alt); border: 1px dashed var(--border-color-hover);
+            display: flex; align-items: center; justify-content: center;
+            color: var(--text-muted); font-size: 0.875rem; border-radius: var(--radius-md); padding: 1rem; text-align: center;
+        }
+
+        /* ==========================================================================
+           19. FOOTER
+           ========================================================================== */
+        .site-footer { background-color: var(--bg-surface); border-top: 1px solid var(--border-color); padding: 4rem 0 2rem; }
+        .footer-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; margin-bottom: 3rem; }
+        .footer-col h4 { font-size: 1.125rem; margin-bottom: 1.25rem; color: var(--text-main); }
+        .footer-col ul { display: flex; flex-direction: column; gap: 0.75rem; }
+        .footer-col a { color: var(--text-secondary); font-size: 0.9375rem; }
+        .footer-col a:hover { color: var(--color-primary); }
+        .footer-brand .brand-logo { margin-bottom: 1rem; }
+        .footer-brand p { font-size: 0.9375rem; }
+        .footer-bottom { padding-top: 2rem; border-top: 1px solid var(--border-color); text-align: center; font-size: 0.875rem; color: var(--text-muted); }
+        .footer-bottom p { margin-bottom: 0.5rem; }
+
+        /* ==========================================================================
+           21. RESPONSIVE STYLES
+           ========================================================================== */
+        @media (min-width: 480px) {
+            .hero-actions { flex-direction: row; }
+        }
+        
+        @media (min-width: 768px) {
+            h1 { font-size: 3rem; }
+            h2 { font-size: 2.25rem; }
+            
+            .info-flow { flex-direction: row; }
+            .flow-arrow { transform: rotate(-90deg); }
+            
+            .class-grid { grid-template-columns: repeat(2, 1fr); }
+            .resource-grid { grid-template-columns: repeat(2, 1fr); }
+            .subject-grid { grid-template-columns: repeat(2, 1fr); }
+            
+            .steps-container { flex-direction: row; justify-content: space-between; }
+            .steps-container::before {
+                content: ''; position: absolute; top: 20px; left: 40px; right: 40px;
+                height: 2px; background-color: var(--border-color); z-index: 1;
+            }
+            .step-item { flex-direction: column; align-items: center; text-align: center; flex: 1; }
+            
+            .footer-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (min-width: 1024px) {
+            .brand-desc { display: inline-block; }
+            .desktop-nav { display: block; }
+            .menu-toggle { display: none; }
+            
+            .resource-grid { grid-template-columns: repeat(3, 1fr); }
+            .subject-grid { grid-template-columns: repeat(3, 1fr); }
+            
+            .footer-grid { grid-template-columns: 2fr 1fr 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container flex items-center justify-between">
+            <a href="index.html" class="brand-logo" aria-label="StudyNest Home">
+                <svg viewBox="0 0 24 24" class="icon" fill="currentColor" stroke="none" aria-hidden="true">
+                    <path d="M12 3L1 9L5 11.18V17.18L12 21L19 17.18V11.18L21 10.09V17H23V9L12 3ZM18.82 9L12 12.72L5.18 9L12 5.28L18.82 9ZM17 15.99L12 18.72L7 15.99V12.27L12 15L17 12.27V15.99Z"/>
+                </svg>
+                StudyNest
+                <span class="brand-desc">Free Study Resources</span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="boards.html">Boards</a></li>
+                    <li><a href="boards.html">Classes</a></li>
+                    <li><a href="important-questions.html">Important Qs</a></li>
+                    <li><a href="mcq.html">MCQs</a></li>
+                    <li><a href="pyq.html">PYQs</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="search.html" class="icon-btn" aria-label="Search resources">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"/><path d="M21 21L16.65 16.65"/></svg>
+                </a>
+                
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode">
+                    <svg id="theme-icon-sun" class="icon" style="display: none;" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <svg id="theme-icon-moon" class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+
+                <button id="mobile-menu-btn" class="icon-btn menu-toggle" aria-expanded="false" aria-label="Open menu" aria-controls="mobile-nav">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-nav" class="mobile-nav-overlay" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-list">
+            <a href="index.html">Home</a>
+            <a href="boards.html">Boards</a>
+            <a href="boards.html">Classes</a>
+            <a href="important-questions.html">Important Questions</a>
+            <a href="mcq.html">MCQs</a>
+            <a href="pyq.html">Previous Year Questions</a>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb-section" aria-label="Breadcrumb">
+            <div class="container">
+                <ol class="breadcrumb">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-separator" aria-hidden="true">❯</li>
+                    <li><a href="boards.html">Boards</a></li>
+                    <li class="breadcrumb-separator" aria-hidden="true">❯</li>
+                    <li class="breadcrumb-current" aria-current="page">AHSEC</li>
+                </ol>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <span class="badge">AHSEC / ASSAM HIGHER SECONDARY</span>
+                <h1>AHSEC Study Notes & Resources</h1>
+                <p class="section-desc text-center">Explore available study notes, subject resources, important questions, MCQs and revision materials for Assam higher-secondary students.</p>
+                
+                <form id="hero-search-form" class="search-wrapper" action="search.html" method="GET">
+                    <svg class="icon search-icon-input" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"/><path d="M21 21L16.65 16.65"/></svg>
+                    <input type="text" id="hero-search-input" name="q" class="search-input" placeholder="Search AHSEC notes, subjects, chapters..." aria-label="Search AHSEC resources">
+                    <button type="submit" class="btn btn-primary search-btn">Search</button>
+                </form>
+
+                <div class="hero-actions">
+                    <a href="#classes" class="btn btn-primary">Browse Class 11</a>
+                    <a href="search.html" class="btn btn-secondary">Search Resources</a>
+                </div>
+                <span class="hero-note">Independent educational resources for students.</span>
+            </div>
+        </section>
+
+        <!-- Information Flow -->
+        <div class="container">
+            <div class="info-flow-wrapper">
+                <h2 class="info-flow-title">How AHSEC Resources Are Organized</h2>
+                <div class="info-flow">
+                    <div class="flow-step">Choose Class</div>
+                    <svg class="icon flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                    <div class="flow-step">Choose Stream / Subject</div>
+                    <svg class="icon flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                    <div class="flow-step">Choose Chapter</div>
+                    <svg class="icon flow-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+                    <div class="flow-step">Open Material</div>
+                </div>
+                <p class="text-center" style="margin-top: 1.5rem; margin-bottom: 0; font-size: 0.9375rem;">Start with your class and then select the relevant subject or stream.</p>
+            </div>
+        </div>
+
+        <!-- Main Class Section -->
+        <section id="classes" class="class-section">
+            <div class="container">
+                <h2 class="text-center">Choose Your Class</h2>
+                <p class="section-desc text-center">Select a higher-secondary class to explore available resources.</p>
+                
+                <div class="grid class-grid">
+                    <!-- Class 11 (Active) -->
+                    <a href="class-11.html" class="class-card-link" aria-label="Explore Class 11 Resources">
+                        <article class="card" style="border-width: 2px; border-color: var(--border-color-hover);">
+                            <div class="class-header">
+                                <span class="class-badge">Class 11</span>
+                                <svg class="icon card-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </div>
+                            <h3>Class 11</h3>
+                            <p>Explore available AHSEC study notes, subject resources, chapter materials and revision resources for Class 11.</p>
+                            <span class="btn btn-primary" style="pointer-events: none;">Explore Class 11</span>
+                        </article>
+                    </a>
+
+                    <!-- Class 12 (Future) -->
+                    <div class="class-inactive" aria-label="Class 12 resources coming soon">
+                        <article class="card">
+                            <div class="class-header">
+                                <span class="class-badge badge-disabled">Coming Soon</span>
+                            </div>
+                            <h3>Class 12</h3>
+                            <p>Class 12 resources can be added here as the StudyNest library expands.</p>
+                            <span class="btn btn-disabled">Coming Soon</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advertisement Placeholder 1 -->
+        <div class="container">
+            <!-- Replace this container with approved Adsterra ad code later. -->
+            <div class="ad-placeholder" aria-hidden="true">
+                <span>Advertisement</span>
+            </div>
+        </div>
+
+        <!-- Subject Exploration Section -->
+        <section id="subjects" style="padding-top: 0;">
+            <div class="container">
+                <h2>Explore Class 11 Subjects</h2>
+                <p class="section-desc">Select a subject or academic area to find available resources.</p>
+                
+                <div class="grid subject-grid">
+                    <a href="class-11.html" class="subject-card">
+                        <div class="subject-info">
+                            <h3>Physics</h3>
+                            <p>Explore available Class 11 Physics study resources.</p>
+                        </div>
+                        <svg class="icon subject-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    
+                    <a href="class-11.html" class="subject-card">
+                        <div class="subject-info">
+                            <h3>Chemistry</h3>
+                            <p>Explore available Class 11 Chemistry study resources.</p>
+                        </div>
+                        <svg class="icon subject-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+
+                    <a href="class-11.html" class="subject-card">
+                        <div class="subject-info">
+                            <h3>Mathematics</h3>
+                            <p>Explore available Class 11 Mathematics study resources.</p>
+                        </div>
+                        <svg class="icon subject-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+
+                    <a href="class-11.html" class="subject-card">
+                        <div class="subject-info">
+                            <h3>English</h3>
+                            <p>Explore available Class 11 English study resources.</p>
+                        </div>
+                        <svg class="icon subject-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+
+                    <a href="class-11.html" class="subject-card">
+                        <div class="subject-info">
+                            <h3>Biology</h3>
+                            <p>Explore available Class 11 Biology study resources.</p>
+                        </div>
+                        <svg class="icon subject-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+
+                    <a href="ahsec.html" class="subject-card">
+                        <div class="subject-info">
+                            <h3>Alternative / Language</h3>
+                            <p>Explore available language-related resources as they are published.</p>
+                        </div>
+                        <svg class="icon subject-arrow" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                </div>
+
+                <div class="stream-note">
+                    <strong>Choose the Subjects Relevant to You:</strong> Higher-secondary subject combinations can vary. Select the subjects relevant to your course or stream and check the individual resource before studying.
+                </div>
+            </div>
+        </section>
+
+        <!-- Study Resource Types -->
+        <section id="resources" style="background-color: var(--bg-surface-alt);">
+            <div class="container">
+                <h2>AHSEC Study Resources</h2>
+                <p class="section-desc">Use different resource types for learning, practice and revision.</p>
+                
+                <div class="grid resource-grid">
+                    <a href="class-11.html" class="resource-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        </div>
+                        <div>
+                            <h3>Chapter Notes</h3>
+                            <p>Read structured notes organized around chapters and topics.</p>
+                        </div>
+                    </a>
+
+                    <a href="important-questions.html" class="resource-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <div>
+                            <h3>Important Questions</h3>
+                            <p>Practice useful questions for revision and exam preparation.</p>
+                        </div>
+                    </a>
+
+                    <a href="mcq.html" class="resource-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                        </div>
+                        <div>
+                            <h3>MCQs</h3>
+                            <p>Practice objective questions and check your understanding.</p>
+                        </div>
+                    </a>
+
+                    <a href="pyq.html" class="resource-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div>
+                            <h3>Previous Year Questions</h3>
+                            <p>Explore available previous-year-question resources.</p>
+                        </div>
+                    </a>
+
+                    <a href="ahsec.html" class="resource-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        </div>
+                        <div>
+                            <h3>Quick Revision</h3>
+                            <p>Use concise resources for focused revision.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Board Resource Flow (Timeline) -->
+        <section class="steps-section" style="border-top: none;">
+            <div class="container">
+                <h2 class="text-center">Your AHSEC Study Path</h2>
+                <div class="steps-container" style="margin-top: 3rem;">
+                    <div class="step-item">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Choose Class</h3>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Choose Subject</h3>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Choose Chapter</h3>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3>Read the Notes</h3>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">05</div>
+                        <div class="step-content">
+                            <h3>Practice & Revise</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advertisement Placeholder 2 -->
+        <div class="container">
+            <!-- Replace this container with approved Adsterra ad code later. -->
+            <div class="ad-placeholder" aria-hidden="true">
+                <span>Advertisement</span>
+            </div>
+        </div>
+
+        <!-- Search CTA & Notices -->
+        <section style="padding-top: 2rem;">
+            <div class="container">
+                <h2 class="text-center">Looking for a Specific Topic?</h2>
+                <p class="section-desc text-center" style="margin-bottom: 2rem;">Search StudyNest for an AHSEC subject, chapter, topic or study resource.</p>
+                
+                <form id="cta-search-form" class="search-wrapper" style="margin-top: 0;" action="search.html" method="GET">
+                    <svg class="icon search-icon-input" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"/><path d="M21 21L16.65 16.65"/></svg>
+                    <input type="text" id="cta-search-input" name="q" class="search-input" placeholder="Search AHSEC resources..." aria-label="Search AHSEC resources">
+                    <button type="submit" class="btn btn-primary search-btn">Search</button>
+                </form>
+
+                <!-- Independent Platform Notice -->
+                <div class="notice-box">
+                    <svg class="icon notice-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                    <div class="notice-content">
+                        <h3>Important Information</h3>
+                        <p>StudyNest is an independent educational resource platform. It is not the official AHSEC website. Resources are intended to support student learning. Students should refer to their prescribed textbooks, teachers and official curriculum/examination resources for authoritative information.</p>
+                    </div>
+                </div>
+
+                <!-- Explore Other Boards -->
+                <div class="explore-more">
+                    <h3>Explore Other Boards</h3>
+                    <div class="explore-links">
+                        <a href="cbse.html">CBSE / NCERT</a>
+                        <a href="seba.html">SEBA / Assam Board</a>
+                        <a href="boards.html">All Boards</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="brand-logo" aria-label="StudyNest Home">
+                        <svg viewBox="0 0 24 24" class="icon" fill="currentColor" stroke="none" aria-hidden="true">
+                            <path d="M12 3L1 9L5 11.18V17.18L12 21L19 17.18V11.18L21 10.09V17H23V9L12 3ZM18.82 9L12 12.72L5.18 9L12 5.28L18.82 9ZM17 15.99L12 18.72L7 15.99V12.27L12 15L17 12.27V15.99Z"/>
+                        </svg>
+                        StudyNest
+                    </a>
+                    <p>Free study notes and educational resources designed to help students learn, revise and prepare more effectively.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Study Resources</h4>
+                    <ul>
+                        <li><a href="boards.html">Boards</a></li>
+                        <li><a href="important-questions.html">Important Questions</a></li>
+                        <li><a href="mcq.html">MCQs</a></li>
+                        <li><a href="pyq.html">PYQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Boards</h4>
+                    <ul>
+                        <li><a href="cbse.html">CBSE / NCERT</a></li>
+                        <li><a href="seba.html">SEBA / Assam Board</a></li>
+                        <li><a href="ahsec.html">AHSEC</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="legal.html">Disclaimer & Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> StudyNest. All rights reserved.</p>
+                <p>StudyNest is an independent educational resource platform and is not affiliated with CBSE, NCERT, SEBA, AHSEC, or any government educational board.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            /* 1. Dynamic Year */
+            const yearSpan = document.getElementById('current-year');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+
+            /* 2. Theme Toggle Logic */
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const iconSun = document.getElementById('theme-icon-sun');
+            const iconMoon = document.getElementById('theme-icon-moon');
+            const htmlElement = document.documentElement;
+
+            const savedTheme = localStorage.getItem('studynest-theme');
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            let currentTheme = 'light';
+            
+            if (savedTheme) {
+                currentTheme = savedTheme;
+            } else if (systemPrefersDark) {
+                currentTheme = 'dark';
+            }
+
+            function setTheme(theme) {
+                htmlElement.setAttribute('data-theme', theme);
+                localStorage.setItem('studynest-theme', theme);
+                
+                if (theme === 'dark') {
+                    iconSun.style.display = 'block';
+                    iconMoon.style.display = 'none';
+                    themeToggleBtn.setAttribute('aria-label', 'Switch to light mode');
+                } else {
+                    iconSun.style.display = 'none';
+                    iconMoon.style.display = 'block';
+                    themeToggleBtn.setAttribute('aria-label', 'Switch to dark mode');
+                }
+            }
+
+            setTheme(currentTheme);
+
+            themeToggleBtn.addEventListener('click', () => {
+                currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+                setTheme(currentTheme);
+            });
+
+            /* 3. Mobile Navigation Logic */
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileNav = document.getElementById('mobile-nav');
+            const menuIcon = mobileMenuBtn.querySelector('svg');
+
+            const hamburgerSvg = '<line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/>';
+            const closeSvg = '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>';
+
+            function toggleMenu() {
+                const isOpen = mobileNav.classList.contains('is-open');
+                if (isOpen) {
+                    closeMenu();
+                } else {
+                    openMenu();
+                }
+            }
+
+            function openMenu() {
+                mobileNav.removeAttribute('hidden');
+                setTimeout(() => {
+                    mobileNav.classList.add('is-open');
+                }, 10);
+                mobileMenuBtn.setAttribute('aria-expanded', 'true');
+                mobileMenuBtn.setAttribute('aria-label', 'Close menu');
+                menuIcon.innerHTML = closeSvg;
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeMenu() {
+                mobileNav.classList.remove('is-open');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                mobileMenuBtn.setAttribute('aria-label', 'Open menu');
+                menuIcon.innerHTML = hamburgerSvg;
+                document.body.style.overflow = '';
+                
+                setTimeout(() => {
+                    if (!mobileNav.classList.contains('is-open')) {
+                        mobileNav.setAttribute('hidden', '');
+                    }
+                }, 300);
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMenu);
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && mobileNav.classList.contains('is-open')) {
+                    closeMenu();
+                    mobileMenuBtn.focus();
+                }
+            });
+
+            const mobileNavLinks = mobileNav.querySelectorAll('a');
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', closeMenu);
+            });
+
+            /* 4. Search Form Validation & Redirect */
+            function handleSearchSubmit(formId, inputId) {
+                const form = document.getElementById(formId);
+                const input = document.getElementById(inputId);
+                
+                if (form && input) {
+                    form.addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        const query = input.value.trim();
+                        
+                        if (query === '') {
+                            input.focus();
+                            input.classList.add('is-invalid');
+                            return;
+                        }
+
+                        window.location.href = 'search.html?q=' + encodeURIComponent(query);
+                    });
+
+                    input.addEventListener('input', () => {
+                        input.classList.remove('is-invalid');
+                    });
+                }
+            }
+
+            // Init both search forms
+            handleSearchSubmit('hero-search-form', 'hero-search-input');
+            handleSearchSubmit('cta-search-form', 'cta-search-input');
+        });
+    </script>
+</body>
+</html>

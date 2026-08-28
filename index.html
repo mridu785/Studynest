@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Metadata -->
+    <title>Free Study Notes for CBSE, SEBA & AHSEC Students | StudyNest</title>
+    <meta name="description" content="StudyNest provides free, original chapter-wise study notes, important questions, MCQs, and previous year questions for CBSE, SEBA, and AHSEC students.">
+    <meta name="theme-color" content="#1e3a8a">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Free Study Notes for CBSE, SEBA & AHSEC Students | StudyNest">
+    <meta property="og:description" content="Find free notes, important questions, MCQs and study materials for your board and class.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-domain.example/">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://your-domain.example/">
+    
+    <!-- JSON-LD Structured Data -->
+    <!-- Replace https://your-domain.example/ with real domain before production -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "StudyNest",
+      "url": "https://your-domain.example/",
+      "description": "Free study notes, important questions, MCQs, and previous year questions for Indian school students.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://your-domain.example/search.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <style>
+        /* ==========================================================================
+           ROOT VARIABLES (Light & Dark Theme)
+           ========================================================================== */
+        :root {
+            /* Light Theme (Default) */
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --bg-surface-alt: #f1f5f9;
+            
+            --color-primary: #1e3a8a; /* Deep Blue */
+            --color-primary-hover: #1e40af;
+            --color-secondary: #3b82f6; /* Accent Blue */
+            --color-success: #10b981; /* Subtle Green */
+            
+            --text-main: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --text-on-primary: #ffffff;
+            
+            --border-color: #e2e8f0;
+            --border-color-hover: #cbd5e1;
+            
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            
+            --transition-fast: 0.2s ease;
+            --transition-normal: 0.3s ease;
+            
+            --header-height: 72px;
+            --container-padding: 1.5rem;
+        }
+
+        [data-theme="dark"] {
+            --bg-body: #0f172a;
+            --bg-surface: #1e293b;
+            --bg-surface-alt: #334155;
+            
+            --color-primary: #60a5fa; /* Lighter blue for dark mode visibility */
+            --color-primary-hover: #93c5fd;
+            --color-secondary: #3b82f6;
+            
+            --text-main: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --text-on-primary: #0f172a;
+            
+            --border-color: #334155;
+            --border-color-hover: #475569;
+            
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+        }
+
+        /* ==========================================================================
+           RESET & BASE STYLES
+           ========================================================================== */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        a:hover {
+            color: var(--color-primary-hover);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img, svg {
+            display: block;
+            max-width: 100%;
+        }
+
+        button {
+            cursor: pointer;
+            font-family: inherit;
+            border: none;
+            background: none;
+        }
+
+        /* Focus States for Accessibility */
+        :focus-visible {
+            outline: 2px solid var(--color-secondary);
+            outline-offset: 2px;
+            border-radius: 4px;
+        }
+
+        /* ==========================================================================
+           TYPOGRAPHY
+           ========================================================================== */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--text-main);
+        }
+
+        h1 { font-size: 2.25rem; letter-spacing: -0.025em; }
+        h2 { font-size: 1.875rem; margin-bottom: 1rem; }
+        h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+        p { margin-bottom: 1rem; color: var(--text-secondary); }
+        
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+        }
+
+        /* ==========================================================================
+           LAYOUT & UTILITIES
+           ========================================================================== */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        .text-center { text-align: center; }
+        
+        .flex { display: flex; }
+        .flex-col { flex-direction: column; }
+        .items-center { align-items: center; }
+        .justify-between { justify-content: space-between; }
+        .justify-center { justify-content: center; }
+        .gap-2 { gap: 0.5rem; }
+        .gap-4 { gap: 1rem; }
+        .gap-6 { gap: 1.5rem; }
+        .gap-8 { gap: 2rem; }
+
+        .grid { display: grid; }
+        
+        /* ==========================================================================
+           COMPONENTS
+           ========================================================================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: var(--radius-md);
+            transition: all var(--transition-fast);
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--color-primary);
+            color: var(--text-on-primary) !important;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-primary-hover);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-secondary {
+            background-color: var(--bg-surface);
+            color: var(--text-main) !important;
+            border: 1px solid var(--border-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-surface-alt);
+            border-color: var(--border-color-hover);
+        }
+
+        .btn-text {
+            color: var(--color-primary);
+            font-weight: 600;
+            background: transparent;
+            padding: 0;
+        }
+
+        .btn-text:hover {
+            color: var(--color-primary-hover);
+            text-decoration: underline;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            background-color: var(--bg-surface-alt);
+            color: var(--color-primary);
+            border-radius: 9999px;
+            border: 1px solid var(--border-color);
+        }
+
+        .card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--border-color-hover);
+        }
+
+        .icon-container {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-md);
+            background-color: var(--bg-surface-alt);
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+        }
+
+        .icon {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        /* ==========================================================================
+           HEADER & NAVIGATION
+           ========================================================================== */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background-color: var(--bg-surface);
+            border-bottom: 1px solid var(--border-color);
+            height: var(--header-height);
+            display: flex;
+            align-items: center;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--color-primary);
+        }
+
+        .brand-logo svg {
+            width: 28px;
+            height: 28px;
+        }
+        
+        .brand-desc {
+            display: none;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            font-weight: normal;
+        }
+
+        .desktop-nav { display: none; }
+        .desktop-nav ul { display: flex; gap: 1.5rem; }
+        .desktop-nav a {
+            color: var(--text-secondary);
+            font-weight: 500;
+            padding: 0.5rem 0;
+        }
+        .desktop-nav a:hover, .desktop-nav a.active {
+            color: var(--color-primary);
+        }
+        .desktop-nav a.active {
+            border-bottom: 2px solid var(--color-primary);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .icon-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-md);
+            color: var(--text-secondary);
+            background: transparent;
+            transition: background var(--transition-fast);
+        }
+
+        .icon-btn:hover {
+            background-color: var(--bg-surface-alt);
+            color: var(--color-primary);
+        }
+
+        /* Mobile Menu Button */
+        .menu-toggle { display: flex; }
+
+        /* Mobile Navigation Overlay */
+        .mobile-nav-overlay {
+            position: fixed;
+            top: var(--header-height);
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: var(--bg-surface);
+            z-index: 40;
+            transform: translateX(100%);
+            transition: transform var(--transition-normal);
+            overflow-y: auto;
+            padding: 2rem var(--container-padding);
+        }
+
+        .mobile-nav-overlay.is-open {
+            transform: translateX(0);
+        }
+
+        .mobile-nav-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .mobile-nav-list a {
+            display: block;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .mobile-nav-list a.active {
+            color: var(--color-primary);
+        }
+
+        /* ==========================================================================
+           HERO SECTION
+           ========================================================================== */
+        .hero {
+            padding: 4rem 0 6rem;
+            text-align: center;
+            background: linear-gradient(to bottom, var(--bg-surface), var(--bg-body));
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero-badge { margin-bottom: 1.5rem; }
+        
+        .hero-title {
+            font-size: 2.5rem;
+            max-width: 800px;
+            margin: 0 auto 1.5rem;
+            color: var(--text-main);
+        }
+        
+        .hero-title span { color: var(--color-primary); }
+
+        .hero-desc {
+            font-size: 1.125rem;
+            max-width: 650px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .hero-search-form {
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            position: relative;
+            display: flex;
+        }
+
+        .hero-search-input {
+            width: 100%;
+            padding: 1rem 1rem 1rem 3rem;
+            font-size: 1rem;
+            border: 2px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            background-color: var(--bg-surface);
+            color: var(--text-main);
+            transition: border-color var(--transition-fast);
+        }
+
+        .hero-search-input:focus {
+            outline: none;
+            border-color: var(--color-primary);
+        }
+
+        .hero-search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+        .hero-search-btn {
+            position: absolute;
+            right: 0.5rem;
+            top: 0.5rem;
+            bottom: 0.5rem;
+            padding: 0 1.5rem;
+            border-radius: var(--radius-md);
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-color);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+            font-size: 0.875rem;
+        }
+
+        .stat-item svg {
+            color: var(--color-success);
+        }
+
+        /* ==========================================================================
+           BROWSE BY BOARD (Section 2)
+           ========================================================================== */
+        .board-grid {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .board-card { align-items: flex-start; text-align: left; }
+        .board-card h3 { margin-bottom: 0.5rem; }
+        .board-card p { margin-bottom: 1.5rem; flex-grow: 1; }
+        
+        .board-meta {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* ==========================================================================
+           BROWSE BY CLASS (Section 3)
+           ========================================================================== */
+        .class-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .class-card {
+            text-align: center;
+            padding: 2rem 1rem;
+            display: block;
+        }
+        
+        .class-card h3 {
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .class-card p { margin-bottom: 0; font-size: 0.875rem; }
+
+        /* ==========================================================================
+           STUDY MATERIALS (Section 4)
+           ========================================================================== */
+        .materials-grid {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .material-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.5rem;
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            transition: all var(--transition-fast);
+        }
+        
+        .material-card:hover {
+            border-color: var(--color-primary);
+            background-color: var(--bg-surface-alt);
+        }
+
+        .material-card .icon-container { margin-bottom: 0; flex-shrink: 0; }
+        .material-card h3 { margin-bottom: 0.25rem; font-size: 1.125rem; }
+        .material-card p { margin-bottom: 0; font-size: 0.875rem; }
+
+        /* ==========================================================================
+           HOW IT WORKS (Section 5)
+           ========================================================================== */
+        .steps-container {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            position: relative;
+        }
+
+        .step-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--color-primary);
+            color: var(--text-on-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            border: 4px solid var(--bg-body);
+        }
+
+        .step-item h3 { font-size: 1.125rem; }
+
+        /* ==========================================================================
+           FEATURED RESOURCES & RECENTLY ADDED (Section 6 & 9)
+           ========================================================================== */
+        .resource-grid {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .resource-card {
+            position: relative;
+        }
+
+        .resource-card .badge {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            font-size: 0.75rem;
+        }
+
+        .resource-card h3 { margin-top: 1.5rem; font-size: 1.25rem; }
+        .resource-card p { margin-bottom: 1.5rem; font-size: 0.9375rem; flex-grow: 1; }
+        .resource-card .meta {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        /* ==========================================================================
+           ADVERTISEMENT PLACEHOLDERS (Section 7 & 11)
+           ========================================================================== */
+        .ad-placeholder {
+            margin: 2rem auto;
+            width: 100%;
+            max-width: 728px;
+            min-height: 90px;
+            background-color: var(--bg-surface-alt);
+            border: 1px dashed var(--border-color-hover);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            border-radius: var(--radius-md);
+            padding: 1rem;
+            text-align: center;
+        }
+
+        /* ==========================================================================
+           WHY STUDYNEST (Section 8)
+           ========================================================================== */
+        .why-section {
+            background-color: var(--bg-surface);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .benefits-grid {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .benefit-item { text-align: center; }
+        .benefit-item .icon-container { background-color: transparent; width: 64px; height: 64px; }
+        .benefit-item .icon { width: 32px; height: 32px; color: var(--color-primary); }
+
+        /* ==========================================================================
+           CTA SECTION (Section 10)
+           ========================================================================== */
+        .cta-section {
+            background-color: var(--color-primary);
+            color: var(--text-on-primary);
+            text-align: center;
+            padding: 5rem 0;
+        }
+
+        .cta-section h2 { color: var(--text-on-primary); margin-bottom: 1rem; }
+        .cta-section p { color: rgba(255, 255, 255, 0.8); margin-bottom: 2rem; font-size: 1.125rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+        
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .cta-section .btn-secondary {
+            background-color: #ffffff;
+            color: var(--color-primary) !important;
+            border: none;
+        }
+
+        .cta-section .btn-secondary:hover {
+            background-color: #f8fafc;
+        }
+
+        .cta-section .btn-text {
+            color: #ffffff;
+        }
+
+        .cta-section .btn-text:hover {
+            color: #e2e8f0;
+        }
+
+        /* ==========================================================================
+           FOOTER
+           ========================================================================== */
+        .site-footer {
+            background-color: var(--bg-surface);
+            border-top: 1px solid var(--border-color);
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-col h4 {
+            font-size: 1.125rem;
+            margin-bottom: 1.25rem;
+            color: var(--text-main);
+        }
+
+        .footer-col ul { display: flex; flex-direction: column; gap: 0.75rem; }
+        .footer-col a { color: var(--text-secondary); font-size: 0.9375rem; }
+        .footer-col a:hover { color: var(--color-primary); }
+
+        .footer-brand .brand-logo { margin-bottom: 1rem; }
+        .footer-brand p { font-size: 0.9375rem; }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        .footer-bottom p { margin-bottom: 0.5rem; }
+
+        /* ==========================================================================
+           RESPONSIVE STYLES (Mobile First)
+           ========================================================================== */
+        
+        /* 390px + */
+        @media (min-width: 390px) {
+            .hero-buttons { flex-direction: row; }
+        }
+
+        /* 768px + (Tablets) */
+        @media (min-width: 768px) {
+            h1 { font-size: 3rem; }
+            h2 { font-size: 2.25rem; }
+            
+            .hero { padding: 6rem 0 8rem; }
+            .hero-search-input { padding: 1.25rem 1.25rem 1.25rem 3.5rem; font-size: 1.125rem; }
+            
+            .board-grid { grid-template-columns: repeat(3, 1fr); }
+            .class-grid { grid-template-columns: repeat(4, 1fr); }
+            
+            .materials-grid { grid-template-columns: repeat(2, 1fr); }
+            
+            .steps-container {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+            .steps-container::before {
+                content: '';
+                position: absolute;
+                top: 20px;
+                left: 10%;
+                right: 10%;
+                height: 2px;
+                background-color: var(--border-color);
+                z-index: 1;
+            }
+            .step-item { flex: 1; }
+            
+            .resource-grid { grid-template-columns: repeat(2, 1fr); }
+            .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+            
+            .cta-buttons { flex-direction: row; gap: 1.5rem; }
+            
+            .footer-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        /* 1024px + (Desktops) */
+        @media (min-width: 1024px) {
+            .brand-desc { display: inline-block; }
+            
+            .desktop-nav { display: block; }
+            .menu-toggle { display: none; }
+            
+            .materials-grid { grid-template-columns: repeat(3, 1fr); }
+            
+            .resource-grid { grid-template-columns: repeat(3, 1fr); }
+            .benefits-grid { grid-template-columns: repeat(4, 1fr); }
+            
+            .footer-grid { grid-template-columns: 2fr 1fr 1fr 1fr; }
+        }
+
+        /* Hide elements meant for JS logic when no-js if needed (Optional but good practice) */
+        .no-js .menu-toggle { display: none; }
+        .no-js .desktop-nav { display: block; }
+
+    </style>
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER
+         ========================================== -->
+    <header class="site-header">
+        <div class="container flex items-center justify-between">
+            
+            <!-- Brand -->
+            <a href="index.html" class="brand-logo" aria-label="StudyNest Home">
+                <svg viewBox="0 0 24 24" class="icon" fill="currentColor" stroke="none">
+                    <path d="M12 3L1 9L5 11.18V17.18L12 21L19 17.18V11.18L21 10.09V17H23V9L12 3ZM18.82 9L12 12.72L5.18 9L12 5.28L18.82 9ZM17 15.99L12 18.72L7 15.99V12.27L12 15L17 12.27V15.99Z"/>
+                </svg>
+                StudyNest
+                <span class="brand-desc">Free Study Resources</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="boards.html">Boards</a></li>
+                    <li><a href="boards.html">Classes</a></li>
+                    <li><a href="important-questions.html">Important Qs</a></li>
+                    <li><a href="mcq.html">MCQs</a></li>
+                    <li><a href="pyq.html">PYQs</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <a href="search.html" class="icon-btn" aria-label="Search resources">
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"/><path d="M21 21L16.65 16.65"/></svg>
+                </a>
+                
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                    <!-- Sun Icon (Hidden in light mode by JS) -->
+                    <svg id="theme-icon-sun" class="icon" style="display: none;" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    <!-- Moon Icon (Default in light mode) -->
+                    <svg id="theme-icon-moon" class="icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+
+                <button id="mobile-menu-btn" class="icon-btn menu-toggle" aria-expanded="false" aria-label="Open menu" aria-controls="mobile-nav">
+                    <svg class="icon" viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Panel -->
+    <nav id="mobile-nav" class="mobile-nav-overlay" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-list">
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="boards.html">Boards</a>
+            <a href="boards.html">Classes</a>
+            <a href="important-questions.html">Important Questions</a>
+            <a href="mcq.html">MCQs</a>
+            <a href="pyq.html">Previous Year Questions</a>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- ==========================================
+             SECTION 1 — HERO SECTION
+             ========================================== -->
+        <section class="hero">
+            <div class="container">
+                <span class="badge hero-badge">Free Study Resources for Students</span>
+                <h1 class="hero-title">Study Smarter with <span>Free Notes</span> and Resources</h1>
+                <p class="hero-desc">Find free, original chapter-wise notes, important questions, MCQs, and revision materials for CBSE, SEBA, and AHSEC students.</p>
+                
+                <form id="hero-search-form" class="hero-search-form" action="search.html" method="GET">
+                    <svg class="icon hero-search-icon" viewBox="0 0 24 24"><path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z"/><path d="M21 21L16.65 16.65"/></svg>
+                    <input type="text" id="hero-search-input" name="q" class="hero-search-input" placeholder="Search notes, subjects, chapters..." aria-label="Search study materials" required>
+                    <button type="submit" class="btn btn-primary hero-search-btn">Search</button>
+                </form>
+
+                <div class="hero-buttons">
+                    <a href="boards.html" class="btn btn-primary">Browse Study Materials</a>
+                    <a href="boards.html" class="btn btn-secondary">Explore Boards</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item"><svg class="icon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Multiple Boards</div>
+                    <div class="stat-item"><svg class="icon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Classes 8–11</div>
+                    <div class="stat-item"><svg class="icon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Chapter-wise Notes</div>
+                    <div class="stat-item"><svg class="icon" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Free Access</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 2 — BROWSE BY BOARD
+             ========================================== -->
+        <section id="boards">
+            <div class="container">
+                <h2>Browse by Board</h2>
+                <p class="section-subtitle">Select your educational board to find relevant chapter notes and study materials tailored to your syllabus.</p>
+                
+                <div class="grid board-grid">
+                    <!-- CBSE Card -->
+                    <article class="card board-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        </div>
+                        <h3>CBSE / NCERT</h3>
+                        <div class="board-meta">Classes 8–11</div>
+                        <p>Complete chapter-wise notes and NCERT solutions designed for central board students.</p>
+                        <a href="cbse.html" class="btn btn-secondary w-full" style="width: 100%;">Explore CBSE</a>
+                    </article>
+
+                    <!-- SEBA Card -->
+                    <article class="card board-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                        </div>
+                        <h3>SEBA / Assam Board</h3>
+                        <div class="board-meta">Classes 8–10</div>
+                        <p>Dedicated study resources and important questions for Assam high school students.</p>
+                        <a href="seba.html" class="btn btn-secondary w-full" style="width: 100%;">Explore SEBA</a>
+                    </article>
+
+                    <!-- AHSEC Card -->
+                    <article class="card board-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        </div>
+                        <h3>AHSEC</h3>
+                        <div class="board-meta">Class 11</div>
+                        <p>Comprehensive study materials for Assam Higher Secondary students.</p>
+                        <a href="ahsec.html" class="btn btn-secondary w-full" style="width: 100%;">Explore AHSEC</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 3 — BROWSE BY CLASS
+             ========================================== -->
+        <section id="classes" style="background-color: var(--bg-surface-alt);">
+            <div class="container">
+                <h2>Choose Your Class</h2>
+                <p class="section-subtitle">Quickly jump to resources designed specifically for your academic year.</p>
+                
+                <div class="grid class-grid">
+                    <a href="class-8.html" class="card class-card">
+                        <h3>8</h3>
+                        <p>Study materials and chapter resources</p>
+                    </a>
+                    <a href="class-9.html" class="card class-card">
+                        <h3>9</h3>
+                        <p>Study materials and chapter resources</p>
+                    </a>
+                    <a href="class-10.html" class="card class-card">
+                        <h3>10</h3>
+                        <p>Study materials and chapter resources</p>
+                    </a>
+                    <a href="class-11.html" class="card class-card">
+                        <h3>11</h3>
+                        <p>Study materials and chapter resources</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 4 — STUDY MATERIALS
+             ========================================== -->
+        <section id="materials">
+            <div class="container">
+                <h2>Everything You Need to Study Better</h2>
+                <p class="section-subtitle">Discover a wide range of learning tools to help you understand concepts and prepare for exams.</p>
+                
+                <div class="grid materials-grid">
+                    <!-- Feature 1 -->
+                    <a href="boards.html" class="material-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        </div>
+                        <div>
+                            <h3>Chapter-wise Notes</h3>
+                            <p>Clear, structured notes for easier learning.</p>
+                        </div>
+                    </a>
+
+                    <!-- Feature 2 -->
+                    <a href="important-questions.html" class="material-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <div>
+                            <h3>Important Questions</h3>
+                            <p>Important practice and revision questions.</p>
+                        </div>
+                    </a>
+
+                    <!-- Feature 3 -->
+                    <a href="mcq.html" class="material-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                        </div>
+                        <div>
+                            <h3>MCQ Practice</h3>
+                            <p>Practice objective questions and test your understanding.</p>
+                        </div>
+                    </a>
+
+                    <!-- Feature 4 -->
+                    <a href="boards.html" class="material-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        </div>
+                        <div>
+                            <h3>Quick Revision</h3>
+                            <p>Short, focused revision resources for exam preparation.</p>
+                        </div>
+                    </a>
+
+                    <!-- Feature 5 -->
+                    <a href="pyq.html" class="material-card">
+                        <div class="icon-container">
+                            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div>
+                            <h3>Previous Year Questions</h3>
+                            <p>Access available previous-year-question resources.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 5 — HOW TO USE THE WEBSITE
+             ========================================== -->
+        <section class="why-section">
+            <div class="container text-center">
+                <h2>How to Use StudyNest</h2>
+                <p class="section-subtitle" style="margin-left: auto; margin-right: auto;">Four simple steps to find your required study material.</p>
+                
+                <div class="steps-container">
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <h3>Choose Your Board</h3>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <h3>Select Your Class</h3>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <h3>Pick a Subject</h3>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">4</div>
+                        <h3>Start Learning</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 6 — POPULAR / FEATURED RESOURCES
+             ========================================== -->
+        <section id="featured">
+            <div class="container">
+                <h2>Featured Study Resources</h2>
+                <p class="section-subtitle">Example starting points to kick off your preparation.</p>
+                
+                <div class="grid resource-grid">
+                    <!-- Resource 1 -->
+                    <article class="card resource-card">
+                        <span class="badge">CBSE / NCERT</span>
+                        <div class="meta">Class 8 • Mathematics</div>
+                        <h3>Mathematics Notes</h3>
+                        <p>Complete chapter-wise explanations and formulas.</p>
+                        <a href="class-8.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+
+                    <!-- Resource 2 -->
+                    <article class="card resource-card">
+                        <span class="badge">SEBA</span>
+                        <div class="meta">Class 9 • Science</div>
+                        <h3>Science Study Guide</h3>
+                        <p>Important questions and structured notes for SEBA students.</p>
+                        <a href="seba.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+
+                    <!-- Resource 3 -->
+                    <article class="card resource-card">
+                        <span class="badge">CBSE / NCERT</span>
+                        <div class="meta">Class 10 • Mathematics</div>
+                        <h3>Class 10 Math Revision</h3>
+                        <p>Quick revision notes and important theorem proofs.</p>
+                        <a href="class-10.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+
+                    <!-- Resource 4 -->
+                    <article class="card resource-card">
+                        <span class="badge">SEBA</span>
+                        <div class="meta">Class 10 • Science</div>
+                        <h3>Science Important Qs</h3>
+                        <p>Frequently asked questions and topic summaries.</p>
+                        <a href="seba.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+
+                    <!-- Resource 5 -->
+                    <article class="card resource-card">
+                        <span class="badge">AHSEC</span>
+                        <div class="meta">Class 11 • Physics</div>
+                        <h3>Physics Chapter Notes</h3>
+                        <p>Detailed notes covering mechanics, thermodynamics, and more.</p>
+                        <a href="ahsec.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+
+                    <!-- Resource 6 -->
+                    <article class="card resource-card">
+                        <span class="badge">CBSE / NCERT</span>
+                        <div class="meta">Class 11 • Chemistry</div>
+                        <h3>Chemistry Basics</h3>
+                        <p>Organic and inorganic chemistry revision material.</p>
+                        <a href="cbse.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 7 — ADVERTISEMENT PLACEHOLDER 1
+             ========================================== -->
+        <div class="container">
+            <!-- Replace this container with approved ad code later -->
+            <div class="ad-placeholder" aria-hidden="true">
+                Advertisement Space
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECTION 8 — WHY STUDYNEST
+             ========================================== -->
+        <section class="why-section" style="background-color: var(--bg-surface-alt);">
+            <div class="container">
+                <h2 class="text-center">Why StudyNest?</h2>
+                <p class="section-subtitle text-center" style="margin-left: auto; margin-right: auto;">Built for students. Designed for better learning.</p>
+                
+                <div class="grid benefits-grid">
+                    <div class="benefit-item">
+                        <div class="icon-container" style="margin: 0 auto 1rem;">
+                            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 16 16 12 12 8"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                        </div>
+                        <h3>Easy to Navigate</h3>
+                        <p>Find study materials through a simple board-to-chapter structure.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="icon-container" style="margin: 0 auto 1rem;">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>Student-Friendly Notes</h3>
+                        <p>Clear explanations designed for easier understanding.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="icon-container" style="margin: 0 auto 1rem;">
+                            <svg class="icon" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        </div>
+                        <h3>Mobile First</h3>
+                        <p>Comfortable studying from phones and tablets.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="icon-container" style="margin: 0 auto 1rem;">
+                            <svg class="icon" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                        <h3>Free to Access</h3>
+                        <p>Educational resources available without requiring student registration.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 9 — LATEST / NEWLY ADDED SECTION
+             ========================================== -->
+        <section id="recent">
+            <div class="container">
+                <h2>Recently Added</h2>
+                <p class="section-subtitle">Fresh resources uploaded for your preparation.</p>
+                
+                <div class="grid class-grid">
+                    <article class="card resource-card">
+                        <span class="badge" style="background-color: var(--color-success); color: white; border: none; top: 1rem; right: 1rem;">New Resource</span>
+                        <div class="meta" style="margin-top: 1rem;">SEBA • Class 10</div>
+                        <h3>Social Science MCQs</h3>
+                        <p>New multiple-choice practice set.</p>
+                        <a href="seba.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+                    
+                    <article class="card resource-card">
+                        <span class="badge" style="background-color: var(--color-success); color: white; border: none; top: 1rem; right: 1rem;">New Resource</span>
+                        <div class="meta" style="margin-top: 1rem;">CBSE • Class 9</div>
+                        <h3>Math Revision</h3>
+                        <p>Important formulas sheet.</p>
+                        <a href="cbse.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+
+                    <article class="card resource-card">
+                        <span class="badge" style="background-color: var(--color-success); color: white; border: none; top: 1rem; right: 1rem;">New Resource</span>
+                        <div class="meta" style="margin-top: 1rem;">AHSEC • Class 11</div>
+                        <h3>Biology Notes</h3>
+                        <p>Cell structure and function notes.</p>
+                        <a href="ahsec.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+
+                    <article class="card resource-card">
+                        <span class="badge" style="background-color: var(--color-success); color: white; border: none; top: 1rem; right: 1rem;">New Resource</span>
+                        <div class="meta" style="margin-top: 1rem;">SEBA • Class 8</div>
+                        <h3>English Grammar</h3>
+                        <p>Basic grammar rules and practice.</p>
+                        <a href="class-8.html" class="btn-text">View Resource &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 10 — STUDY CTA
+             ========================================== -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Start Learning?</h2>
+                <p>Select your educational board and discover structured, high-quality study materials designed for your success.</p>
+                <div class="cta-buttons">
+                    <a href="boards.html" class="btn btn-secondary">Browse All Boards</a>
+                    <a href="search.html" class="btn btn-text">Search for Notes</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION 11 — ADVERTISEMENT PLACEHOLDER 2
+             ========================================== -->
+        <div class="container">
+            <!-- Replace this container with approved ad code later -->
+            <div class="ad-placeholder" style="margin-top: 4rem; margin-bottom: 0;" aria-hidden="true">
+                Advertisement Space
+            </div>
+        </div>
+    </main>
+
+    <!-- ==========================================
+         GLOBAL FOOTER
+         ========================================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Group 1 -->
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="brand-logo" aria-label="StudyNest Home">
+                        <svg viewBox="0 0 24 24" class="icon" fill="currentColor" stroke="none">
+                            <path d="M12 3L1 9L5 11.18V17.18L12 21L19 17.18V11.18L21 10.09V17H23V9L12 3ZM18.82 9L12 12.72L5.18 9L12 5.28L18.82 9ZM17 15.99L12 18.72L7 15.99V12.27L12 15L17 12.27V15.99Z"/>
+                        </svg>
+                        StudyNest
+                    </a>
+                    <p>Free study notes and resources designed to help students learn, revise and prepare more effectively.</p>
+                </div>
+
+                <!-- Group 2 -->
+                <div class="footer-col">
+                    <h4>Study Resources</h4>
+                    <ul>
+                        <li><a href="boards.html">Boards</a></li>
+                        <li><a href="important-questions.html">Important Questions</a></li>
+                        <li><a href="mcq.html">MCQs</a></li>
+                        <li><a href="pyq.html">PYQs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Group 3 -->
+                <div class="footer-col">
+                    <h4>Supported Boards</h4>
+                    <ul>
+                        <li><a href="cbse.html">CBSE / NCERT</a></li>
+                        <li><a href="seba.html">SEBA / Assam Board</a></li>
+                        <li><a href="ahsec.html">AHSEC</a></li>
+                    </ul>
+                </div>
+
+                <!-- Group 4 -->
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="legal.html">Disclaimer & Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> StudyNest. All rights reserved.</p>
+                <p>StudyNest is an independent educational resource platform and is not affiliated with CBSE, NCERT, SEBA, AHSEC, or any government educational board.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         JAVASCRIPT
+         ========================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            /* -----------------------------------------------------------
+               1. Dynamic Copyright Year
+               ----------------------------------------------------------- */
+            const yearSpan = document.getElementById('current-year');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+
+            /* -----------------------------------------------------------
+               2. Theme Toggle Logic
+               ----------------------------------------------------------- */
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const iconSun = document.getElementById('theme-icon-sun');
+            const iconMoon = document.getElementById('theme-icon-moon');
+            const htmlElement = document.documentElement;
+
+            // Check saved preference or system preference
+            const savedTheme = localStorage.getItem('studynest-theme');
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            
+            let currentTheme = 'light';
+            
+            if (savedTheme) {
+                currentTheme = savedTheme;
+            } else if (systemPrefersDark) {
+                currentTheme = 'dark';
+            }
+
+            // Apply initial theme
+            setTheme(currentTheme);
+
+            themeToggleBtn.addEventListener('click', () => {
+                currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+                setTheme(currentTheme);
+            });
+
+            function setTheme(theme) {
+                htmlElement.setAttribute('data-theme', theme);
+                localStorage.setItem('studynest-theme', theme);
+                
+                if (theme === 'dark') {
+                    iconSun.style.display = 'block';
+                    iconMoon.style.display = 'none';
+                    themeToggleBtn.setAttribute('aria-label', 'Switch to Light Mode');
+                } else {
+                    iconSun.style.display = 'none';
+                    iconMoon.style.display = 'block';
+                    themeToggleBtn.setAttribute('aria-label', 'Switch to Dark Mode');
+                }
+            }
+
+            /* -----------------------------------------------------------
+               3. Mobile Navigation Logic
+               ----------------------------------------------------------- */
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileNav = document.getElementById('mobile-nav');
+            const menuIcon = mobileMenuBtn.querySelector('svg');
+
+            // SVGs for hamburger and close icon
+            const hamburgerSvg = '<line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/>';
+            const closeSvg = '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>';
+
+            function toggleMenu() {
+                const isOpen = mobileNav.classList.contains('is-open');
+                
+                if (isOpen) {
+                    closeMenu();
+                } else {
+                    openMenu();
+                }
+            }
+
+            function openMenu() {
+                mobileNav.removeAttribute('hidden');
+                // Small delay to allow display block to apply before transition
+                setTimeout(() => {
+                    mobileNav.classList.add('is-open');
+                }, 10);
+                mobileMenuBtn.setAttribute('aria-expanded', 'true');
+                mobileMenuBtn.setAttribute('aria-label', 'Close menu');
+                menuIcon.innerHTML = closeSvg;
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            }
+
+            function closeMenu() {
+                mobileNav.classList.remove('is-open');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                mobileMenuBtn.setAttribute('aria-label', 'Open menu');
+                menuIcon.innerHTML = hamburgerSvg;
+                document.body.style.overflow = '';
+                
+                // Wait for transition before hiding
+                setTimeout(() => {
+                    if (!mobileNav.classList.contains('is-open')) {
+                        mobileNav.setAttribute('hidden', '');
+                    }
+                }, 300); // Matches CSS transition duration
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMenu);
+
+            // Close on Escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && mobileNav.classList.contains('is-open')) {
+                    closeMenu();
+                    mobileMenuBtn.focus();
+                }
+            });
+
+            // Close on link click inside mobile nav
+            const mobileNavLinks = mobileNav.querySelectorAll('a');
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', closeMenu);
+            });
+
+            /* -----------------------------------------------------------
+               4. Search Form Logic
+               ----------------------------------------------------------- */
+            const searchForm = document.getElementById('hero-search-form');
+            const searchInput = document.getElementById('hero-search-input');
+
+            if (searchForm && searchInput) {
+                searchForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    
+                    const query = searchInput.value.trim();
+                    
+                    if (query === '') {
+                        // Keep focus and show subtle accessible validation state
+                        searchInput.focus();
+                        searchInput.style.borderColor = 'var(--color-primary)';
+                        return;
+                    }
+
+                    // Redirect to search page with encoded query
+                    window.location.href = `search.html?q=${encodeURIComponent(query)}`;
+                });
+
+                // Reset border color on input
+                searchInput.addEventListener('input', () => {
+                    searchInput.style.borderColor = '';
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>
